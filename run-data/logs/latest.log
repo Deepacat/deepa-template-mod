@@ -1,0 +1,39 @@
+[18May2026 11:18:02.268] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\Evan\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, templatemod, --all, --output, C:\Users\Evan\Desktop\deepa forge mod template\src\generated\resources, --existing, C:\Users\Evan\Desktop\deepa forge mod template\src\main\resources]
+[18May2026 11:18:02.275] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.8 by Azul Systems, Inc.; OS Windows 10 arch amd64 version 10.0
+[18May2026 11:18:02.490] [main/WARN] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Configuration file C:\Users\Evan\Desktop\deepa forge mod template\run-data\config\fml.toml is not correct. Correcting
+[18May2026 11:18:02.492] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[18May2026 11:18:02.493] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[18May2026 11:18:02.493] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[18May2026 11:18:02.495] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[18May2026 11:18:02.538] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[18May2026 11:18:02.616] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Evan/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[18May2026 11:18:03.377] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Evan\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.10\ccc533c7dd67e0983217197d7549c8b49e7ab453\javafmllanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[18May2026 11:18:03.384] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Evan\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.10\e9a2879fe3612ea34b9728ec2633304a1e67d480\lowcodelanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[18May2026 11:18:03.391] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Evan\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.10\ec5cefbbc65c67302b8fac317010faab85fa14b9\mclanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[18May2026 11:18:03.397] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Evan\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.10\94dae566be650566ea9115a1414ab76bfcf5a804\fmlcore-1.20.1-47.4.10.jar is missing mods.toml file
+[18May2026 11:18:03.558] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[18May2026 11:18:05.551] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\Evan\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, templatemod, --all, --output, C:\Users\Evan\Desktop\deepa forge mod template\src\generated\resources, --existing, C:\Users\Evan\Desktop\deepa forge mod template\src\main\resources]
+[18May2026 11:18:06.166] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\Evan\Desktop\deepa forge mod template\build\createSrgToMcp\output.srg
+[18May2026 11:18:06.660] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [templatemod]
+[18May2026 11:18:13.188] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.10, for MC 1.20.1 with MCP 20230612.114412
+[18May2026 11:18:13.189] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.10 Initialized
+[18May2026 11:18:13.491] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[18May2026 11:18:13.498] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.253 ms
+[18May2026 11:18:13.870] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Evan/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[18May2026 11:18:13.870] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Evan/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[18May2026 11:18:14.085] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: templatemod
+[18May2026 11:18:14.089] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: templatemod finished after 3 ms
+[18May2026 11:18:14.089] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: templatemod
+[18May2026 11:18:14.089] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: templatemod finished after 0 ms
+[18May2026 11:18:14.090] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Sound Definitions
+[18May2026 11:18:14.091] [main/INFO] [net.minecraft.data.DataGenerator/]: Sound Definitions finished after 1 ms
+[18May2026 11:18:14.091] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[18May2026 11:18:14.113] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 22 ms
+[18May2026 11:18:14.113] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[18May2026 11:18:14.113] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 0 ms
+[18May2026 11:18:14.115] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id templatemod
+[18May2026 11:18:14.281] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id templatemod finished after 165 ms
+[18May2026 11:18:14.281] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id templatemod
+[18May2026 11:18:14.283] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id templatemod finished after 1 ms
+[18May2026 11:18:14.283] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 199 ms
+[18May2026 11:18:14.295] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 0, old count: 0, new count: 1, removed stale: 0, written: 0
